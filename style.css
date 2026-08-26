@@ -1,0 +1,162 @@
+body{
+    background-color: #E2C0B4;
+    margin: 0;
+}
+header{
+    padding: 5px 10px;
+    background-color: #C9A896;
+    color:#6B5448;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer{
+    background-color: #C9A896;
+    color: #6B5448;
+    padding: 5px ;
+    text-align: center;
+}
+.nav{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+.nav a{
+    color:#6B5448;;
+    text-decoration: none;
+    padding: 5px 10px ;
+}
+
+.hero{
+    background: url(img/Gemini_Generated_Image_2t9qp32t9qp32t9q.png);
+    padding: 20px;
+    display:flex;
+    min-height: 70vh;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.books-text{
+    color: #C9A896;
+}
+.ab{
+    margin: 5px;
+    padding: 5px;
+    color: #6B5448;
+}
+.n{
+    text-align: center;
+    color: #3a2e28;
+}
+.eda{
+    display: flex;
+    padding: 50px;
+    margin: 100px;
+    justify-content: space-evenly;
+    align-items: center;
+    color: #6B5448;
+}
+.eda h1{
+    color: #3a2e28;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 15px;                           
+    max-width: 900px;                    
+    margin: 0 auto;                      
+}
+
+.card {
+    width: 100%;                         
+    height: 200px;                       
+    object-fit: cover;                   
+    border-radius: 8px;
+}
+.v{
+    text-align: center;
+    color: #6B5448;
+}
+.button{
+    border: 3px solid #3a2e28;
+    border-radius: 5px;
+    color:#E2C0B4;
+    font-size: 1rem;
+    font-weight: 700px;
+    padding: 10px 25px;
+    text-decoration: none;
+    background: #634438;
+    background: linear-gradient(141deg,rgba(99, 68, 56, 1) 0%, rgba(153, 130, 92, 1) 50%, rgba(97, 65, 20, 1) 100%);
+    transition: all 0.3s ease;
+}
+.button:hover{
+    background: #634438;
+    background: linear-gradient(141deg, rgba(99, 68, 56, 0.88) 0%, rgba(153, 130, 92, 0.8) 50%, rgba(97, 65, 20, 0.83) 100%);
+    transform: scale(1.05) translateY(-3px);
+}
+.form {
+  background: #C9A896; 
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 400px;
+  margin: 50px auto;
+}
+.form h2{
+    text-align: center;
+    color: #3a2e28;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block; 
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #f5e6d3; 
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  background-color: #9b785d; 
+  color: #c0a1a1; 
+  border: 2px solid transparent; 
+  border-radius: 5px;
+  box-sizing: border-box; 
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #d4a373; 
+  outline: none; 
+  box-shadow: 0 0 5px rgba(212, 163, 115, 0.5);
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background-color: #8c5a3c; 
+  color: #fff8f0; 
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #6b4c35;
+}
